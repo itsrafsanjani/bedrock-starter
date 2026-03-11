@@ -7,6 +7,8 @@
  * A good default policy is to deviate from the production config as little as
  * possible. Try to define as much of your configuration in this file as you
  * can.
+ * 
+ * Hello World
  */
 
 use Roots\WPConfig\Config;
